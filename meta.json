@@ -1,0 +1,171 @@
+{
+ "id": "w182",
+ "repo": "tobosakugasan",
+ "repository": "https://github.com/boku-kai/tobosakugasan",
+ "title": "東方朔画賛",
+ "writer": "王羲之",
+ "script": "楷書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1192938",
+   "title": "宋拓晋唐小楷",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1192938",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1192938/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1192938/images/007-1.jpg",
+     "thumb": "ndl/1192938/thumbs/007-1.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000007",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3109,
+      1024,
+      1523,
+      3301
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/007-2.jpg",
+     "thumb": "ndl/1192938/thumbs/007-2.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000007",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      494,
+      993,
+      1419,
+      3307
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/008-1.jpg",
+     "thumb": "ndl/1192938/thumbs/008-1.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000008",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3208,
+      993,
+      1430,
+      3312
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/008-2.jpg",
+     "thumb": "ndl/1192938/thumbs/008-2.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000008",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      489,
+      993,
+      1435,
+      3307
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/009-1.jpg",
+     "thumb": "ndl/1192938/thumbs/009-1.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000009",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3203,
+      983,
+      1425,
+      3312
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/009-2.jpg",
+     "thumb": "ndl/1192938/thumbs/009-2.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000009",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      504,
+      998,
+      1435,
+      3307
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/010-1.jpg",
+     "thumb": "ndl/1192938/thumbs/010-1.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000010",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3213,
+      972,
+      1419,
+      3322
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/010-2.jpg",
+     "thumb": "ndl/1192938/thumbs/010-2.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000010",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      489,
+      998,
+      1435,
+      3307
+     ]
+    },
+    {
+     "file": "ndl/1192938/images/011.jpg",
+     "thumb": "ndl/1192938/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1192938/R0000011",
+     "width": 5199,
+     "height": 4965,
+     "rect": [
+      3197,
+      988,
+      1419,
+      3322
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 528,
+  "books": [
+   {
+    "book": "宋拓晋唐小楷 東方朔画賛 (1932 年の複製)",
+    "year": "1932",
+    "source": "https://dl.ndl.go.jp/pid/1192938",
+    "holder": "国立国会図書館",
+    "count": 528,
+    "scripts": {
+     "楷書": 528
+    }
+   }
+  ]
+ }
+}
